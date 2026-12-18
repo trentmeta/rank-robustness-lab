@@ -1,0 +1,48 @@
+{
+  "id": "MMLU-Pro three-subject slice; each subject 20%\u201350%",
+  "categories": [
+    "Math",
+    "Law",
+    "Psychology"
+  ],
+  "focal": "GPT-4o",
+  "grid_denominator": 300,
+  "score_radius": "0.05",
+  "scores": {
+    "GPT-4o": [
+      "76.1",
+      "51.0",
+      "79.2"
+    ],
+    "Claude 3 Opus": [
+      "69.6",
+      "53.5",
+      "76.3"
+    ],
+    "GPT-4 Turbo": [
+      "62.8",
+      "51.2",
+      "78.3"
+    ],
+    "Claude 3 Sonnet": [
+      "49.0",
+      "42.7",
+      "72.2"
+    ],
+    "Llama 3 70B Instruct": [
+      "54.0",
+      "39.9",
+      "70.2"
+    ]
+  },
+  "lower": [
+    60,
+    60,
+    60
+  ],
+  "upper": [
+    150,
+    150,
+    150
+  ]
+}

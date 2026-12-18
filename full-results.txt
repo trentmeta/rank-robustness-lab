@@ -1,0 +1,12 @@
+11 complete rows; 60 exact policy-box vertices.
+GPT-4V(ision) (Playground) minimum margin across all rivals: 18.257167 pp.
+GPT-4V(ision) (Playground) > BLIP-2 FLAN-T5-XXL: min margin +18.25717 pp; no strict point flip; robust no-flip verified
+BLIP-2 FLAN-T5-XXL > InstructBLIP-T5-XXL: min margin -0.24233 pp; strict flip infimum 4.66016 pp weight moved; robust flip verified
+InstructBLIP-T5-XXL > LLaVA-1.5-13B: min margin -0.55343 pp; strict flip infimum 2.84932 pp weight moved; robust flip verified
+LLaVA-1.5-13B > Qwen-VL-7B-Chat: min margin -0.36909 pp; strict flip infimum 7.90131 pp weight moved; robust flip verified
+Qwen-VL-7B-Chat > CogVLM: min margin +1.89384 pp; no strict point flip; robust no-flip verified
+CogVLM > LLaMA-Adapter2-7B: min margin +1.26565 pp; no strict point flip; robust no-flip verified
+LLaMA-Adapter2-7B > MiniGPT4-Vicuna-13B: min margin -0.70547 pp; strict flip infimum 2.27619 pp weight moved; robust flip verified
+MiniGPT4-Vicuna-13B > Adept Fuyu-8B: min margin -0.01741 pp; strict flip infimum 19.32857 pp weight moved; robust flip verified
+Adept Fuyu-8B > Kosmos2: min margin +0.04180 pp; no strict point flip; robust no-flip verified
+Kosmos2 > OpenFlamingo2-9B: min margin -0.27344 pp; strict flip infimum 5.04161 pp weight moved; robust flip verified

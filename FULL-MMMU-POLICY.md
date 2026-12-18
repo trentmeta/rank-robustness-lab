@@ -1,0 +1,8 @@
+# Full-table robustness check — fixed before evaluating the full matrix
+2026-12-18 UTC. This freezes a follow-up analysis policy before its computation, not a registered protocol or a blind dataset selection. The earlier three-discipline examples and some individual printed scores were already known.
+
+Use MMMU CVPR 2024 Table 2 (PDF page 6), all six Test disciplines, and every unstarred text+image model row with complete Test scores. Exclude external starred submissions, text-only rows and human baselines. Include GPT-4V Playground per the same rule, note its interface, and publish no broader claim about all MMMU models. Baseline weights are original test-item shares. Allow each discipline 50% to 150% of its original share, with one vector common to all models and weights summing to one. Distance is total weight moved, half the L1 distance. Use exact rational arithmetic.
+
+Report (1) the baseline winner's smallest margin in the weight policy, (2) all adjacent printed-overall rank pairs and the least weight that can tie or reverse them using rendered subject rates, (3) which adjacent reversals can be certified for every binary-count assignment matching the rounded category and overall values. Count half-step rounding ties as possible. Verify feasibility by integer counts per reported test denominator and explicitly record any infeasible model row. For a pairwise robust negative claim, use an exact certificate when available; otherwise say the replay did not resolve it. A strict loss needs more than the boundary distance. Neither rank regret nor reweighting is statistical significance or new model evaluation.
+
+No live models, spending, repository writes or outreach.

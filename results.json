@@ -1,0 +1,365 @@
+[
+  {
+    "id": "MMLU-Pro three-subject slice; each subject 20%\u201350%",
+    "focal": "GPT-4o",
+    "categories": [
+      "Math",
+      "Law",
+      "Psychology"
+    ],
+    "grid_count": 5986,
+    "grid_denominator": 300,
+    "baseline_weights": [
+      "1/3",
+      "1/3",
+      "1/3"
+    ],
+    "baseline_focal_rank": 1,
+    "best_rank": 1,
+    "worst_rank": 1,
+    "ranks": [
+      {
+        "rank": 1,
+        "grid_count": 5986,
+        "weights": [
+          "1/3",
+          "1/3",
+          "1/3"
+        ],
+        "weight_mass_moved": "0"
+      }
+    ],
+    "winner_sets": [
+      {
+        "models": [
+          "GPT-4o"
+        ],
+        "grid_count": 5986
+      }
+    ],
+    "pairwise_best_lower_bound": 1,
+    "pairwise_worst_upper_bound": 1,
+    "nearest_loss_of_first_on_printed_scores": null,
+    "nearest_loss_of_first_robust_to_score_radius": null,
+    "score_box_radius": "1/20",
+    "score_box_best_possible_rank": 1,
+    "score_box_worst_possible_rank": 1
+  },
+  {
+    "id": "MMLU-Pro 2024 Table 2, three selected subjects and five 5-shot models",
+    "focal": "GPT-4o",
+    "categories": [
+      "Math",
+      "Law",
+      "Psychology"
+    ],
+    "grid_count": 45451,
+    "grid_denominator": 300,
+    "baseline_weights": [
+      "1/3",
+      "1/3",
+      "1/3"
+    ],
+    "baseline_focal_rank": 1,
+    "best_rank": 1,
+    "worst_rank": 3,
+    "ranks": [
+      {
+        "rank": 1,
+        "grid_count": 39557,
+        "weights": [
+          "1/3",
+          "1/3",
+          "1/3"
+        ],
+        "weight_mass_moved": "0"
+      },
+      {
+        "rank": 2,
+        "grid_count": 5742,
+        "weights": [
+          "23/300",
+          "59/100",
+          "1/3"
+        ],
+        "weight_mass_moved": "77/300"
+      },
+      {
+        "rank": 3,
+        "grid_count": 152,
+        "weights": [
+          "0",
+          "41/50",
+          "9/50"
+        ],
+        "weight_mass_moved": "73/150"
+      }
+    ],
+    "winner_sets": [
+      {
+        "models": [
+          "GPT-4o"
+        ],
+        "grid_count": 39557
+      },
+      {
+        "models": [
+          "Claude 3 Opus"
+        ],
+        "grid_count": 5894
+      }
+    ],
+    "pairwise_best_lower_bound": 1,
+    "pairwise_worst_upper_bound": 3,
+    "nearest_loss_of_first_on_printed_scores": {
+      "weights": [
+        "23/300",
+        "59/100",
+        "1/3"
+      ],
+      "weight_mass_moved": "77/300"
+    },
+    "nearest_loss_of_first_robust_to_score_radius": {
+      "weights": [
+        "19/300",
+        "3/5",
+        "101/300"
+      ],
+      "weight_mass_moved": "27/100"
+    },
+    "score_box_radius": "1/20",
+    "score_box_best_possible_rank": 1,
+    "score_box_worst_possible_rank": 3
+  },
+  {
+    "id": "MMMU CVPR 2024 Table 2; first 3 Test disciplines, first 4 unstarred rows; each weight 20%\u201350%",
+    "focal": "MiniGPT4-Vicuna-13B",
+    "categories": [
+      "Art & Design",
+      "Business",
+      "Science"
+    ],
+    "grid_count": 5986,
+    "grid_denominator": 300,
+    "baseline_weights": [
+      "1/3",
+      "1/3",
+      "1/3"
+    ],
+    "baseline_focal_rank": 1,
+    "best_rank": 1,
+    "worst_rank": 2,
+    "ranks": [
+      {
+        "rank": 1,
+        "grid_count": 5917,
+        "weights": [
+          "1/3",
+          "1/3",
+          "1/3"
+        ],
+        "weight_mass_moved": "0"
+      },
+      {
+        "rank": 2,
+        "grid_count": 69,
+        "weights": [
+          "34/75",
+          "61/300",
+          "103/300"
+        ],
+        "weight_mass_moved": "13/100"
+      }
+    ],
+    "winner_sets": [
+      {
+        "models": [
+          "MiniGPT4-Vicuna-13B"
+        ],
+        "grid_count": 5916
+      },
+      {
+        "models": [
+          "OpenFlamingo2-9B"
+        ],
+        "grid_count": 69
+      },
+      {
+        "models": [
+          "OpenFlamingo2-9B",
+          "MiniGPT4-Vicuna-13B"
+        ],
+        "grid_count": 1
+      }
+    ],
+    "pairwise_best_lower_bound": 1,
+    "pairwise_worst_upper_bound": 2,
+    "nearest_loss_of_first_on_printed_scores": {
+      "weights": [
+        "34/75",
+        "61/300",
+        "103/300"
+      ],
+      "weight_mass_moved": "13/100"
+    },
+    "nearest_loss_of_first_robust_to_score_radius": null,
+    "score_box_radius": "1/20",
+    "score_box_best_possible_rank": 1,
+    "score_box_worst_possible_rank": 2
+  },
+  {
+    "id": "minimal best-rank shortcut counterexample",
+    "focal": "Focal",
+    "categories": [
+      "A",
+      "B"
+    ],
+    "grid_count": 11,
+    "grid_denominator": 10,
+    "baseline_weights": [
+      "1/2",
+      "1/2"
+    ],
+    "baseline_focal_rank": 3,
+    "best_rank": 2,
+    "worst_rank": 3,
+    "ranks": [
+      {
+        "rank": 2,
+        "grid_count": 10,
+        "weights": [
+          "2/5",
+          "3/5"
+        ],
+        "weight_mass_moved": "1/10"
+      },
+      {
+        "rank": 3,
+        "grid_count": 1,
+        "weights": [
+          "1/2",
+          "1/2"
+        ],
+        "weight_mass_moved": "0"
+      }
+    ],
+    "winner_sets": [
+      {
+        "models": [
+          "B-specialist"
+        ],
+        "grid_count": 5
+      },
+      {
+        "models": [
+          "A-specialist",
+          "B-specialist"
+        ],
+        "grid_count": 1
+      },
+      {
+        "models": [
+          "A-specialist"
+        ],
+        "grid_count": 5
+      }
+    ],
+    "pairwise_best_lower_bound": 1,
+    "pairwise_worst_upper_bound": 3,
+    "nearest_loss_of_first_on_printed_scores": null,
+    "nearest_loss_of_first_robust_to_score_radius": null,
+    "score_box_radius": "0",
+    "score_box_best_possible_rank": 2,
+    "score_box_worst_possible_rank": 3
+  },
+  {
+    "id": "minimal worst-rank shortcut counterexample",
+    "focal": "Focal",
+    "categories": [
+      "A",
+      "B"
+    ],
+    "grid_count": 11,
+    "grid_denominator": 10,
+    "baseline_weights": [
+      "1/2",
+      "1/2"
+    ],
+    "baseline_focal_rank": 1,
+    "best_rank": 1,
+    "worst_rank": 2,
+    "ranks": [
+      {
+        "rank": 1,
+        "grid_count": 3,
+        "weights": [
+          "1/2",
+          "1/2"
+        ],
+        "weight_mass_moved": "0"
+      },
+      {
+        "rank": 2,
+        "grid_count": 8,
+        "weights": [
+          "3/10",
+          "7/10"
+        ],
+        "weight_mass_moved": "1/5"
+      }
+    ],
+    "winner_sets": [
+      {
+        "models": [
+          "B-specialist"
+        ],
+        "grid_count": 4
+      },
+      {
+        "models": [
+          "Focal",
+          "B-specialist"
+        ],
+        "grid_count": 1
+      },
+      {
+        "models": [
+          "Focal"
+        ],
+        "grid_count": 1
+      },
+      {
+        "models": [
+          "Focal",
+          "A-specialist"
+        ],
+        "grid_count": 1
+      },
+      {
+        "models": [
+          "A-specialist"
+        ],
+        "grid_count": 4
+      }
+    ],
+    "pairwise_best_lower_bound": 1,
+    "pairwise_worst_upper_bound": 3,
+    "nearest_loss_of_first_on_printed_scores": {
+      "weights": [
+        "3/10",
+        "7/10"
+      ],
+      "weight_mass_moved": "1/5"
+    },
+    "nearest_loss_of_first_robust_to_score_radius": {
+      "weights": [
+        "3/10",
+        "7/10"
+      ],
+      "weight_mass_moved": "1/5"
+    },
+    "score_box_radius": "0",
+    "score_box_best_possible_rank": 1,
+    "score_box_worst_possible_rank": 2
+  }
+]

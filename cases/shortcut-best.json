@@ -1,0 +1,7 @@
+{
+  "id": "minimal best-rank shortcut counterexample",
+  "categories": ["A", "B"],
+  "focal": "Focal",
+  "grid_denominator": 10,
+  "scores": {"Focal": ["9/20", "9/20"], "A-specialist": [1, 0], "B-specialist": [0, 1]}
+}

@@ -1,0 +1,16 @@
+{
+  "id":"MMMU CVPR 2024 Table 2; first 3 Test disciplines, first 4 unstarred rows; each weight 20%–50%",
+  "categories":["Art & Design","Business","Science"],
+  "question_counts":[1163,1428,2426],
+  "focal":"MiniGPT4-Vicuna-13B",
+  "grid_denominator":300,
+  "lower":[60,60,60],
+  "upper":[150,150,150],
+  "score_radius":"0.05",
+  "scores":{
+    "OpenFlamingo2-9B":["31.7","23.5","26.3"],
+    "Kosmos2":["28.8","23.7","26.6"],
+    "Adept Fuyu-8B":["29.9","27.0","25.6"],
+    "MiniGPT4-Vicuna-13B":["30.2","27.0","26.2"]
+  }
+}

@@ -1,0 +1,19 @@
+test_certified_leader_and_adjacent_reversals (test_full_table.FullTableTests.test_certified_leader_and_adjacent_reversals) ... ok
+test_exact_three_point_transfer (test_full_table.FullTableTests.test_exact_three_point_transfer) ... ok
+test_policy_and_inputs (test_full_table.FullTableTests.test_policy_and_inputs) ... ok
+test_tie_boundary_not_a_strict_reversal (test_full_table.FullTableTests.test_tie_boundary_not_a_strict_reversal) ... ok
+test_balanced_grid (test_mmmu.HoldoutTests.test_balanced_grid) ... ok
+test_exact_radius_and_baseline_only (test_mmmu.HoldoutTests.test_exact_radius_and_baseline_only) ... ok
+test_weights_switch_winner_under_integer_rounding (test_mmmu.HoldoutTests.test_weights_switch_winner_under_integer_rounding) ... ok
+test_competition_rank_and_box (test_ranklab.RankTests.test_competition_rank_and_box) ... ok
+test_continuous_certificate (test_ranklab.RankTests.test_continuous_certificate) ... ok
+test_empty_grid_rejected (test_ranklab.RankTests.test_empty_grid_rejected) ... ok
+test_independent_product_enumerator (test_ranklab.RankTests.test_independent_product_enumerator) ... ok
+test_mmlu_balanced_and_witness (test_ranklab.RankTests.test_mmlu_balanced_and_witness) ... ok
+test_two_pairwise_shortcuts (test_ranklab.RankTests.test_two_pairwise_shortcuts) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 1.722s
+
+OK
+Fixed 3-point witness: MiniGPT4 minimum 27.575158%; LLaMA-Adapter maximum 27.552643%

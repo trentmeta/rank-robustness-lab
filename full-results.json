@@ -1,0 +1,730 @@
+{
+  "analysis": "six-discipline MMMU and all eligible Table 2 rows",
+  "question_counts": [
+    1163,
+    1428,
+    2426,
+    1752,
+    947,
+    2784
+  ],
+  "baseline_weights": [
+    "1163/10500",
+    "17/125",
+    "1213/5250",
+    "146/875",
+    "947/10500",
+    "232/875"
+  ],
+  "lower": [
+    "1163/21000",
+    "17/250",
+    "1213/10500",
+    "73/875",
+    "947/21000",
+    "116/875"
+  ],
+  "upper": [
+    "1163/7000",
+    "51/250",
+    "1213/3500",
+    "219/875",
+    "947/7000",
+    "348/875"
+  ],
+  "policy_vertices": 60,
+  "compatible_count_vectors": {
+    "GPT-4V(ision) (Playground)": 36,
+    "BLIP-2 FLAN-T5-XXL": 24,
+    "InstructBLIP-T5-XXL": 8,
+    "LLaVA-1.5-13B": 24,
+    "Qwen-VL-7B-Chat": 13,
+    "CogVLM": 24,
+    "LLaMA-Adapter2-7B": 24,
+    "MiniGPT4-Vicuna-13B": 19,
+    "Adept Fuyu-8B": 4,
+    "Kosmos2": 24,
+    "OpenFlamingo2-9B": 23
+  },
+  "winner_against_all": [
+    {
+      "higher": "GPT-4V(ision) (Playground)",
+      "lower": "BLIP-2 FLAN-T5-XXL",
+      "baseline_point_margin": "2280469/105000",
+      "min_point_margin": "109543/6000",
+      "min_point_margin_weights": [
+        "1163/7000",
+        "17/250",
+        "629/2625",
+        "73/875",
+        "947/21000",
+        "348/875"
+      ],
+      "strict_flip_infimum": null,
+      "tie_boundary_weights": null,
+      "higher_score_range_at_min": [
+        "6636949/127365",
+        "1329106/25473"
+      ],
+      "lower_score_range_at_min": [
+        "8624573/254730",
+        "2878931/84910"
+      ],
+      "rounding_certified_strict_flip_at_point_min": false,
+      "rounding_certified_no_strict_flip": true,
+      "possible_flip_distance_lower_bound": null
+    },
+    {
+      "higher": "GPT-4V(ision) (Playground)",
+      "lower": "InstructBLIP-T5-XXL",
+      "baseline_point_margin": "2298463/105000",
+      "min_point_margin": "186483/10000",
+      "min_point_margin_weights": [
+        "1163/7000",
+        "17/250",
+        "629/2625",
+        "73/875",
+        "947/21000",
+        "348/875"
+      ],
+      "strict_flip_infimum": null,
+      "tie_boundary_weights": null,
+      "higher_score_range_at_min": [
+        "6636949/127365",
+        "1329106/25473"
+      ],
+      "lower_score_range_at_min": [
+        "406103/12130",
+        "2845177/84910"
+      ],
+      "rounding_certified_strict_flip_at_point_min": false,
+      "rounding_certified_no_strict_flip": true,
+      "possible_flip_distance_lower_bound": null
+    },
+    {
+      "higher": "GPT-4V(ision) (Playground)",
+      "lower": "LLaVA-1.5-13B",
+      "baseline_point_margin": "2320303/105000",
+      "min_point_margin": "1332083/70000",
+      "min_point_margin_weights": [
+        "1163/7000",
+        "17/250",
+        "523/3500",
+        "73/875",
+        "947/7000",
+        "348/875"
+      ],
+      "strict_flip_infimum": null,
+      "tie_boundary_weights": null,
+      "higher_score_range_at_min": [
+        "2783413/50946",
+        "4644111/84910"
+      ],
+      "lower_score_range_at_min": [
+        "1295711/36390",
+        "908125/25473"
+      ],
+      "rounding_certified_strict_flip_at_point_min": false,
+      "rounding_certified_no_strict_flip": true,
+      "possible_flip_distance_lower_bound": null
+    },
+    {
+      "higher": "GPT-4V(ision) (Playground)",
+      "lower": "Qwen-VL-7B-Chat",
+      "baseline_point_margin": "398009/17500",
+      "min_point_margin": "2015959/105000",
+      "min_point_margin_weights": [
+        "1163/7000",
+        "17/250",
+        "629/2625",
+        "73/875",
+        "947/21000",
+        "348/875"
+      ],
+      "strict_flip_infimum": null,
+      "tie_boundary_weights": null,
+      "higher_score_range_at_min": [
+        "6636949/127365",
+        "1329106/25473"
+      ],
+      "lower_score_range_at_min": [
+        "2795157/84910",
+        "2797583/84910"
+      ],
+      "rounding_certified_strict_flip_at_point_min": false,
+      "rounding_certified_no_strict_flip": true,
+      "possible_flip_distance_lower_bound": null
+    },
+    {
+      "higher": "GPT-4V(ision) (Playground)",
+      "lower": "CogVLM",
+      "baseline_point_margin": "2687197/105000",
+      "min_point_margin": "1517419/70000",
+      "min_point_margin_weights": [
+        "1243/21000",
+        "17/250",
+        "1213/3500",
+        "73/875",
+        "947/21000",
+        "348/875"
+      ],
+      "strict_flip_infimum": null,
+      "tie_boundary_weights": null,
+      "higher_score_range_at_min": [
+        "12285013/244230",
+        "2460275/48846"
+      ],
+      "lower_score_range_at_min": [
+        "499459/17445",
+        "2335073/81410"
+      ],
+      "rounding_certified_strict_flip_at_point_min": false,
+      "rounding_certified_no_strict_flip": true,
+      "possible_flip_distance_lower_bound": null
+    },
+    {
+      "higher": "GPT-4V(ision) (Playground)",
+      "lower": "LLaMA-Adapter2-7B",
+      "baseline_point_margin": "2938027/105000",
+      "min_point_margin": "1653081/70000",
+      "min_point_margin_weights": [
+        "1243/21000",
+        "17/250",
+        "1213/3500",
+        "73/875",
+        "947/21000",
+        "348/875"
+      ],
+      "strict_flip_infimum": null,
+      "tie_boundary_weights": null,
+      "higher_score_range_at_min": [
+        "12285013/244230",
+        "2460275/48846"
+      ],
+      "lower_score_range_at_min": [
+        "931253/34890",
+        "1088594/40705"
+      ],
+      "rounding_certified_strict_flip_at_point_min": false,
+      "rounding_certified_no_strict_flip": true,
+      "possible_flip_distance_lower_bound": null
+    },
+    {
+      "higher": "GPT-4V(ision) (Playground)",
+      "lower": "MiniGPT4-Vicuna-13B",
+      "baseline_point_margin": "2954279/105000",
+      "min_point_margin": "4866863/210000",
+      "min_point_margin_weights": [
+        "1243/21000",
+        "17/250",
+        "1213/3500",
+        "73/875",
+        "947/21000",
+        "348/875"
+      ],
+      "strict_flip_infimum": null,
+      "tie_boundary_weights": null,
+      "higher_score_range_at_min": [
+        "12285013/244230",
+        "2460275/48846"
+      ],
+      "lower_score_range_at_min": [
+        "1325621/48846",
+        "3319286/122115"
+      ],
+      "rounding_certified_strict_flip_at_point_min": false,
+      "rounding_certified_no_strict_flip": true,
+      "possible_flip_distance_lower_bound": null
+    },
+    {
+      "higher": "GPT-4V(ision) (Playground)",
+      "lower": "Adept Fuyu-8B",
+      "baseline_point_margin": "248141/8750",
+      "min_point_margin": "413681/17500",
+      "min_point_margin_weights": [
+        "1243/21000",
+        "17/250",
+        "1213/3500",
+        "73/875",
+        "947/21000",
+        "348/875"
+      ],
+      "strict_flip_infimum": null,
+      "tie_boundary_weights": null,
+      "higher_score_range_at_min": [
+        "12285013/244230",
+        "2460275/48846"
+      ],
+      "lower_score_range_at_min": [
+        "1087393/40705",
+        "2175949/81410"
+      ],
+      "rounding_certified_strict_flip_at_point_min": false,
+      "rounding_certified_no_strict_flip": true,
+      "possible_flip_distance_lower_bound": null
+    },
+    {
+      "higher": "GPT-4V(ision) (Playground)",
+      "lower": "Kosmos2",
+      "baseline_point_margin": "1019141/35000",
+      "min_point_margin": "4973831/210000",
+      "min_point_margin_weights": [
+        "1163/21000",
+        "17/250",
+        "1213/3500",
+        "229/2625",
+        "947/21000",
+        "348/875"
+      ],
+      "strict_flip_infimum": null,
+      "tie_boundary_weights": null,
+      "higher_score_range_at_min": [
+        "2313029/45990",
+        "51469/1022"
+      ],
+      "lower_score_range_at_min": [
+        "612076/22995",
+        "408857/15330"
+      ],
+      "rounding_certified_strict_flip_at_point_min": false,
+      "rounding_certified_no_strict_flip": true,
+      "possible_flip_distance_lower_bound": null
+    },
+    {
+      "higher": "GPT-4V(ision) (Playground)",
+      "lower": "OpenFlamingo2-9B",
+      "baseline_point_margin": "513629/17500",
+      "min_point_margin": "2552617/105000",
+      "min_point_margin_weights": [
+        "1243/21000",
+        "17/250",
+        "1213/3500",
+        "73/875",
+        "947/21000",
+        "348/875"
+      ],
+      "strict_flip_infimum": null,
+      "tie_boundary_weights": null,
+      "higher_score_range_at_min": [
+        "12285013/244230",
+        "2460275/48846"
+      ],
+      "lower_score_range_at_min": [
+        "2116033/81410",
+        "1059761/40705"
+      ],
+      "rounding_certified_strict_flip_at_point_min": false,
+      "rounding_certified_no_strict_flip": true,
+      "possible_flip_distance_lower_bound": null
+    }
+  ],
+  "adjacent_pairs": [
+    {
+      "higher": "GPT-4V(ision) (Playground)",
+      "lower": "BLIP-2 FLAN-T5-XXL",
+      "baseline_point_margin": "2280469/105000",
+      "min_point_margin": "109543/6000",
+      "min_point_margin_weights": [
+        "1163/7000",
+        "17/250",
+        "629/2625",
+        "73/875",
+        "947/21000",
+        "348/875"
+      ],
+      "strict_flip_infimum": null,
+      "tie_boundary_weights": null,
+      "higher_score_range_at_min": [
+        "6636949/127365",
+        "1329106/25473"
+      ],
+      "lower_score_range_at_min": [
+        "8624573/254730",
+        "2878931/84910"
+      ],
+      "rounding_certified_strict_flip_at_point_min": false,
+      "rounding_certified_no_strict_flip": true,
+      "possible_flip_distance_lower_bound": null
+    },
+    {
+      "higher": "BLIP-2 FLAN-T5-XXL",
+      "lower": "InstructBLIP-T5-XXL",
+      "baseline_point_margin": "2999/17500",
+      "min_point_margin": "-727/3000",
+      "min_point_margin_weights": [
+        "1163/21000",
+        "51/250",
+        "1213/3500",
+        "568/2625",
+        "947/21000",
+        "116/875"
+      ],
+      "strict_flip_infimum": "29359/630000",
+      "tie_boundary_weights": [
+        "1163/10500",
+        "115039/630000",
+        "1213/5250",
+        "146/875",
+        "947/21000",
+        "166091/630000"
+      ],
+      "higher_score_range_at_min": [
+        "291061/9198",
+        "97175/3066"
+      ],
+      "lower_score_range_at_min": [
+        "244442/7665",
+        "104864/3285"
+      ],
+      "rounding_certified_strict_flip_at_point_min": true,
+      "rounding_certified_no_strict_flip": false,
+      "possible_flip_distance_lower_bound": "225386/6288875",
+      "guaranteed_flip_witness": {
+        "distance": "61796029/1029000000",
+        "weights": [
+          "1163/10500",
+          "201740029/1029000000",
+          "1213/5250",
+          "146/875",
+          "947/21000",
+          "257438971/1029000000"
+        ],
+        "higher_score_range": [
+          "6595556026937/200531520000",
+          "2495499125239/75756352000"
+        ],
+        "lower_score_range": [
+          "18716245145203/568172640000",
+          "112393040124767/3409035840000"
+        ]
+      }
+    },
+    {
+      "higher": "InstructBLIP-T5-XXL",
+      "lower": "LLaVA-1.5-13B",
+      "baseline_point_margin": "26/125",
+      "min_point_margin": "-1937/3500",
+      "min_point_margin_weights": [
+        "1163/7000",
+        "17/250",
+        "1213/10500",
+        "219/875",
+        "947/7000",
+        "139/525"
+      ],
+      "strict_flip_infimum": "52/1825",
+      "tie_boundary_weights": [
+        "1163/10500",
+        "981/9125",
+        "1213/5250",
+        "146/875",
+        "90971/766500",
+        "232/875"
+      ],
+      "higher_score_range_at_min": [
+        "1324427/36540",
+        "294549/8120"
+      ],
+      "lower_score_range_at_min": [
+        "2688557/73080",
+        "897229/24360"
+      ],
+      "rounding_certified_strict_flip_at_point_min": true,
+      "rounding_certified_no_strict_flip": false,
+      "possible_flip_distance_lower_bound": "8523/359875",
+      "guaranteed_flip_witness": {
+        "distance": "3348690833/98833000000",
+        "weights": [
+          "1163/10500",
+          "10092597167/98833000000",
+          "1213/5250",
+          "146/875",
+          "36787458499/296499000000",
+          "232/875"
+        ],
+        "higher_score_range": [
+          "46033388598185441/1336534472280000",
+          "46071575297393441/1336534472280000"
+        ],
+        "lower_score_range": [
+          "1535719502178511/44551149076000",
+          "15377352784605493/445511490760000"
+        ]
+      }
+    },
+    {
+      "higher": "LLaVA-1.5-13B",
+      "lower": "Qwen-VL-7B-Chat",
+      "baseline_point_margin": "67751/105000",
+      "min_point_margin": "-77509/210000",
+      "min_point_margin_weights": [
+        "1163/21000",
+        "51/250",
+        "2251/10500",
+        "73/875",
+        "947/21000",
+        "348/875"
+      ],
+      "strict_flip_infimum": "66371/840000",
+      "tie_boundary_weights": [
+        "64549/840000",
+        "17/125",
+        "1213/5250",
+        "146/875",
+        "947/21000",
+        "289091/840000"
+      ],
+      "higher_score_range_at_min": [
+        "1116029/36390",
+        "3913292/127365"
+      ],
+      "lower_score_range_at_min": [
+        "7905791/254730",
+        "7913069/254730"
+      ],
+      "rounding_certified_strict_flip_at_point_min": true,
+      "rounding_certified_no_strict_flip": false,
+      "possible_flip_distance_lower_bound": "7358228/114433375",
+      "guaranteed_flip_witness": {
+        "distance": "3933834043/42043000000",
+        "weights": [
+          "18332074699/294301000000",
+          "17/125",
+          "1213/5250",
+          "146/875",
+          "947/21000",
+          "105568646301/294301000000"
+        ],
+        "higher_score_range": [
+          "59720398690926569/1905770846784000",
+          "42731399872005853/1361264890560000"
+        ],
+        "lower_score_range": [
+          "213657025874237/6806324452800",
+          "149682694447613963/4764427116960000"
+        ]
+      }
+    },
+    {
+      "higher": "Qwen-VL-7B-Chat",
+      "lower": "CogVLM",
+      "baseline_point_margin": "299143/105000",
+      "min_point_margin": "132569/70000",
+      "min_point_margin_weights": [
+        "1163/21000",
+        "17/250",
+        "1213/3500",
+        "229/2625",
+        "947/21000",
+        "348/875"
+      ],
+      "strict_flip_infimum": null,
+      "tie_boundary_weights": null,
+      "higher_score_range_at_min": [
+        "22261/730",
+        "155973/5110"
+      ],
+      "lower_score_range_at_min": [
+        "219253/7665",
+        "1317937/45990"
+      ],
+      "rounding_certified_strict_flip_at_point_min": false,
+      "rounding_certified_no_strict_flip": true,
+      "possible_flip_distance_lower_bound": null
+    },
+    {
+      "higher": "CogVLM",
+      "lower": "LLaMA-Adapter2-7B",
+      "baseline_point_margin": "8361/3500",
+      "min_point_margin": "132893/105000",
+      "min_point_margin_weights": [
+        "1163/21000",
+        "51/250",
+        "1213/3500",
+        "568/2625",
+        "947/21000",
+        "116/875"
+      ],
+      "strict_flip_infimum": null,
+      "tie_boundary_weights": null,
+      "higher_score_range_at_min": [
+        "14537/511",
+        "655544/22995"
+      ],
+      "lower_score_range_at_min": [
+        "69443/2555",
+        "626366/22995"
+      ],
+      "rounding_certified_strict_flip_at_point_min": false,
+      "rounding_certified_no_strict_flip": true,
+      "possible_flip_distance_lower_bound": null
+    },
+    {
+      "higher": "LLaMA-Adapter2-7B",
+      "lower": "MiniGPT4-Vicuna-13B",
+      "baseline_point_margin": "4063/26250",
+      "min_point_margin": "-5291/7500",
+      "min_point_margin_weights": [
+        "1163/21000",
+        "51/250",
+        "326/2625",
+        "73/875",
+        "947/7000",
+        "348/875"
+      ],
+      "strict_flip_infimum": "239/10500",
+      "tie_boundary_weights": [
+        "11/125",
+        "17/125",
+        "1213/5250",
+        "146/875",
+        "593/5250",
+        "232/875"
+      ],
+      "higher_score_range_at_min": [
+        "6864989/254730",
+        "3438044/127365"
+      ],
+      "lower_score_range_at_min": [
+        "1006567/36390",
+        "3528443/127365"
+      ],
+      "rounding_certified_strict_flip_at_point_min": true,
+      "rounding_certified_no_strict_flip": false,
+      "possible_flip_distance_lower_bound": "12114971/784318500",
+      "guaranteed_flip_witness": {
+        "distance": "2202796697/74697000000",
+        "weights": [
+          "2023595101/24899000000",
+          "17/125",
+          "1213/5250",
+          "146/875",
+          "8939754697/74697000000",
+          "232/875"
+        ],
+        "higher_score_range": [
+          "4526092260556501/164536725234000",
+          "4533927342710501/164536725234000"
+        ],
+        "lower_score_range": [
+          "3780885409583719/137113937695000",
+          "3784802950660719/137113937695000"
+        ]
+      }
+    },
+    {
+      "higher": "MiniGPT4-Vicuna-13B",
+      "lower": "Adept Fuyu-8B",
+      "baseline_point_margin": "23413/105000",
+      "min_point_margin": "-1219/70000",
+      "min_point_margin_weights": [
+        "487/3000",
+        "51/250",
+        "1213/10500",
+        "219/875",
+        "947/7000",
+        "116/875"
+      ],
+      "strict_flip_infimum": "1353/7000",
+      "tie_boundary_weights": [
+        "1163/10500",
+        "527/2625",
+        "511/3000",
+        "219/875",
+        "947/7000",
+        "116/875"
+      ],
+      "higher_score_range_at_min": [
+        "6825479/244230",
+        "683362/24423"
+      ],
+      "lower_score_range_at_min": [
+        "683386/24423",
+        "6837349/244230"
+      ],
+      "rounding_certified_strict_flip_at_point_min": true,
+      "rounding_certified_no_strict_flip": false,
+      "possible_flip_distance_lower_bound": "560947/4441500"
+    },
+    {
+      "higher": "Adept Fuyu-8B",
+      "lower": "Kosmos2",
+      "baseline_point_margin": "26577/35000",
+      "min_point_margin": "8779/210000",
+      "min_point_margin_weights": [
+        "1163/21000",
+        "17/250",
+        "1213/3500",
+        "229/2625",
+        "947/21000",
+        "348/875"
+      ],
+      "strict_flip_infimum": null,
+      "tie_boundary_weights": null,
+      "higher_score_range_at_min": [
+        "614032/22995",
+        "1228721/45990"
+      ],
+      "lower_score_range_at_min": [
+        "612076/22995",
+        "408857/15330"
+      ],
+      "rounding_certified_strict_flip_at_point_min": false,
+      "rounding_certified_no_strict_flip": true,
+      "possible_flip_distance_lower_bound": null
+    },
+    {
+      "higher": "Kosmos2",
+      "lower": "OpenFlamingo2-9B",
+      "baseline_point_margin": "8117/35000",
+      "min_point_margin": "-19141/70000",
+      "min_point_margin_weights": [
+        "1163/7000",
+        "51/250",
+        "39/140",
+        "73/875",
+        "947/7000",
+        "116/875"
+      ],
+      "strict_flip_infimum": "8117/161000",
+      "tie_boundary_weights": [
+        "77849/483000",
+        "17/125",
+        "1213/5250",
+        "146/875",
+        "947/10500",
+        "34571/161000"
+      ],
+      "higher_score_range_at_min": [
+        "160068/6065",
+        "2244353/84910"
+      ],
+      "lower_score_range_at_min": [
+        "2263477/84910",
+        "226664/8491"
+      ],
+      "rounding_certified_strict_flip_at_point_min": true,
+      "rounding_certified_no_strict_flip": false,
+      "possible_flip_distance_lower_bound": "5126504/128617125",
+      "guaranteed_flip_witness": {
+        "distance": "39038793141/617141000000",
+        "weights": [
+          "1163/7000",
+          "17/125",
+          "1213/5250",
+          "146/875",
+          "25937647489/264489000000",
+          "124591734859/617141000000"
+        ],
+        "higher_score_range": [
+          "433805919179478841/16270601551680000",
+          "434506770255349787/16270601551680000"
+        ],
+        "lower_score_range": [
+          "14483560822145059/542353385056000",
+          "2071293804735237/77479055008000"
+        ]
+      }
+    }
+  ]
+}
